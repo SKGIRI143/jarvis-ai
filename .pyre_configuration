@@ -1,0 +1,15 @@
+{
+  "source_directories": ["."],
+  "search_path": ["."],
+  "exclude": [
+    ".venv",
+    "venv",
+    "__pycache__",
+    ".git",
+    "personal_ai_companion"
+  ],
+  "ignore_all_errors": [
+    ".venv",
+    "personal_ai_companion"
+  ]
+}

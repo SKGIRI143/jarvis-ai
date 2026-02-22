@@ -1,0 +1,21 @@
+{
+    "include": [
+        "backend",
+        "utils",
+        "config.py",
+        "run_jarvis.py"
+    ],
+    "exclude": [
+        ".venv",
+        "**/__pycache__",
+        "personal_ai_companion"
+    ],
+    "pythonVersion": "3.11",
+    "pythonPlatform": "Windows",
+    "typeCheckingMode": "basic",
+    "reportMissingImports": false,
+    "reportMissingModuleSource": false,
+    "extraPaths": [
+        "."
+    ]
+}
